@@ -1,0 +1,41 @@
+{
+  "name": "Gather",
+  "enabled": true,
+  "secret": "whsec_gather_7718FEqiz2JzVdBP4r90XRCK",
+  "triggerType": "At Need",
+  "version": {
+    "current": "1.0",
+    "supported": "1.x",
+    "releaseDate": "2024",
+    "status": "Production"
+  },
+  "capabilities": [
+    "webhooks",
+    "mapping",
+    "schemaValidation",
+    "retryQueue",
+    "deadLetterQueue",
+    "businessRules",
+    "simulator"
+  ],
+  "retryPolicy": {
+    "maxRetries": 3,
+    "delayMs": 5000
+  },
+  "duplicateStrategy": ["email"],
+  "fieldMapping": {
+    "caseId": "id",
+    "firstName": "deceased.firstName",
+    "lastName": "deceased.lastName",
+    "email": "deceased.email",
+    "phone": "deceased.phone",
+    "funeralHome": "location.name",
+    "director": "service.director",
+    "serviceDate": "service.date",
+    "caseStatus": "status",
+    "address": "location.address",
+    "city": "location.city",
+    "state": "location.state",
+    "zip": "location.zip"
+  }
+}

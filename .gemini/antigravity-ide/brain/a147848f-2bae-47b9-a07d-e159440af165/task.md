@@ -1,0 +1,27 @@
+- [x] Implement core gateway services (Port 3000)
+  - [x] Create/update `config/gather.json`
+  - [x] Implement `src/connectors/gather/mapper.js`
+  - [x] Implement `src/connectors/gather/validator.js`
+  - [x] Update `src/controllers/crm.controller.js` to support triggerType filtering
+  - [x] Update `src/config/config-loader.js` with Gather default settings
+- [x] Implement Next.js Server API Routes (Port 3001)
+  - [x] Update `api/stats/route.ts`
+  - [x] Update `api/config/route.ts`
+  - [x] Update `api/test-webhook/route.ts`
+  - [x] Update `api/docs/openapi/route.ts`
+  - [x] Update `api/docs/postman/route.ts`
+- [x] Implement Next.js Dashboard UI (Port 3001)
+  - [x] Update `Sidebar.tsx` navigation links
+  - [x] Update `page.tsx` tab handler & page registry
+  - [x] Update `DashboardPage.tsx` status badges & gather panel
+  - [x] Update `IntegrationsPage.tsx` CRM list
+  - [x] Update `ConfigurationPage.tsx` Gather config tab
+  - [x] Update `RequestDrawer.tsx` visual mapping pipeline steps
+  - [x] Create Developer Docs Portal page (`/docs/gather`)
+  - [x] Create Guided Onboarding Wizard (`/integrations/gather-wizard`)
+  - [x] Create Payload Simulator (`/tools/gather-simulator`)
+  - [x] Create Visual Mapping Studio (`/tools/mapping-studio`)
+- [x] Update automated tests & README
+  - [x] Expand `src/tests/integration.test.js` with Gather test cases
+  - [x] Update `README.md` with Gather as reference implementation
+  - [x] Run test suite to verify success

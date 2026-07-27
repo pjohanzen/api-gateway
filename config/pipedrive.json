@@ -1,0 +1,6 @@
+{
+  "pipeline_id": null,
+  "stage_id": null,
+  "owner_id": null,
+  "duplicateStrategy": ["email"]
+}

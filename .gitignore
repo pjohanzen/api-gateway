@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+dashboard/node_modules/
+
+# Next.js build output
+.next/
+dashboard/.next/
+dashboard/out/
+
+# Environment files
+.env
+.env.local
+.env.production
+.env*.local
+
+# Logs and data runtime outputs
+src/logs/*.log
+*.log
+data/
+
+# Backup and scratch scripts
+*.bak
+fix_jsx*.js
+cleanup_pages.js
+.DS_Store

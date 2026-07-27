@@ -1,0 +1,33 @@
+{
+  "name": "fca-integration",
+  "version": "1.6.0",
+  "description": "FCA Funeral CRM to Pipedrive Integration Service Gateway",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "tui": "node tui.js",
+    "test": "node --test src/tests/integration.test.js",
+    "dashboard": "npm run dev --prefix dashboard",
+    "dashboard:build": "npm run build --prefix dashboard",
+    "dashboard:start": "npm run start --prefix dashboard -- -p 3001"
+  },
+  "keywords": [
+    "funeral",
+    "crm",
+    "pipedrive",
+    "integration"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "neo-blessed": "^0.2.0",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

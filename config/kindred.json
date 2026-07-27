@@ -1,0 +1,20 @@
+{
+  "name": "Kindred",
+  "enabled": false,
+  "fieldMapping": {
+    "caseId": "caseId",
+    "firstName": "firstName",
+    "lastName": "lastName",
+    "email": "email",
+    "phone": "phone",
+    "funeralHome": "funeralHome",
+    "director": "director",
+    "serviceDate": "serviceDate",
+    "caseStatus": "caseStatus",
+    "address": "address",
+    "city": "city",
+    "state": "state",
+    "zip": "zip"
+  },
+  "secret": "whsec_kindred_8771FEqiz2JzVdBP4r90XRCK"
+}
